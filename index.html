@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reaction Time Test</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <h3>Reaction Time Test Game v2.0🚀</h3>
+    <div class="game-container">
+        <h3>Input Mode: SpaceBar or Click Me</h3>
+        <button id="start">Start Game</button>
+        <p id="message">Press "<b style="font-weight: bold; color:aqua">Start Game</b>" to begin</p>
+        <button id="click" onkeydown="spacebarGame(event)" disabled>Click Me</button>
+        <p id="result">Current Reaction Time: -- </p>
+        <div class="history-container">
+            <h4>Reaction Time History</h4>
+            <ol id="HistoryList"></ol>
+        </div>
+
+    </div>
+    <!-- <script src="script.js"></script> -->
+</body>
+</html>
